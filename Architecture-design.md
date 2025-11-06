@@ -4,7 +4,7 @@
 
 `
 ## Table of Contents
-- [Introduction](#introduction)
+- [Introduction](introduction)
 - [Installation](#installation)
   - [Requirements](#requirements)
   - [Setup](#setup)
