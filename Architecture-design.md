@@ -3,7 +3,10 @@
 ## Introduction
 
 `
-## Table of Ccntent
+## Table of Contents
+- [Introduction](#introduction)
+- [Installation](#installation)
+- [Usage](#usage)
  
 `
 
