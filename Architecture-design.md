@@ -1,10 +1,5 @@
-# Architecture design
-
-## Introduction
-
 `
 ## Table of Contents
- - Introduction
 - [Introduction](##introduction)
 - [Installation](##installation)
   - [Requirements](#requirements)
@@ -13,7 +8,13 @@
  
 `
 
+## Introduction
+
+## Installation
+
 ### Requirements
+
+
 
 This page is develop for Archecture design
 
