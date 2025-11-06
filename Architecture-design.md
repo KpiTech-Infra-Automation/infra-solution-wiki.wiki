@@ -6,6 +6,8 @@
 ## Table of Contents
 - [Introduction](#introduction)
 - [Installation](#installation)
+  - [Requirements](#requirements)
+  - [Setup](#setup)
 - [Usage](#usage)
  
 `
