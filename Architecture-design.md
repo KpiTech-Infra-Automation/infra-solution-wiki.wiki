@@ -22,5 +22,5 @@ This page is develop for Archecture design
 
 1. * new 
 
-
-(|)
+|Column 1         |Column 2              |    Column 3        |
+|-----------------|----------------------|--------------------|
