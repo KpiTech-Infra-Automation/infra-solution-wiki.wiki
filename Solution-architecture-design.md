@@ -1,1 +1,0 @@
-Solution architecture design
