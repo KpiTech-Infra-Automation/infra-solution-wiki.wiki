@@ -3,6 +3,7 @@
 
 - [Intoduction](#Intoduction)
   - [subtask](#subtask)
+  - [Installation](#Installation)
 
 
 
@@ -14,6 +15,8 @@ Welcome to the KpiTech Infra Solution Wiki! This space serves as the central hub
 
 
 ### subtask
+
+### Installation
 
 
 
