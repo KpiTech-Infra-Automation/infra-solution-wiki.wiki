@@ -1,5 +1,5 @@
-## Architecture design
+# Architecture design
 
-# Introduction
+## Introduction
 
 this page is page for Archecture design 
