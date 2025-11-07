@@ -2,11 +2,11 @@
 
 # 📝Table of Content
 
-- [Intoduction](#Intoduction)
+- [Introduction](#Introduction)
   - [Objectives](#Objectives)
   - [Architecture Overview ](#ArchitectureOverview)
   - [DevOps Solution Design](#DevOpsSolutionDesign )
-  - [Installation Steps](#InstallationSteps)
+  - [Setup Installation Guide](#SetupInstallationGuide)
 
 ---
 
