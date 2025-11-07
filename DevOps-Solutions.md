@@ -1,6 +1,6 @@
 ---
 
-# Table of Content
+# 📝Table of Content
 
 - [Intoduction](#Intoduction)
   - [subtask](#subtask)
@@ -8,7 +8,7 @@
 
 ---
 
-## Intoduction
+## 📘Intoduction
 
 Welcome to the KpiTech Infra Solution Wiki! This space serves as the central hub for all documentation related to the project.
 
