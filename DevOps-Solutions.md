@@ -16,4 +16,8 @@ Welcome to the KpiTech Infra Solution Wiki! This space serves as the central hub
 ### Installation
 
 
+|   c1    |   C2  |
+|-----------|-------|
+| R1       |  R2    |
+
 
