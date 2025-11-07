@@ -25,6 +25,7 @@ This document outlines the key components, architecture, tools, and best practic
 
 ### 🛠️DevOpsSolutionDesign
 
+
 DevOps Solution Design is the blueprint for implementing DevOps practices across software development and IT operations
 
 [GitHub](https://github.com)![Alt text](https://github.com/KpiTech-Infra-Automation/Infra-automation-public/blob/main/DevOps-design.JPG)
@@ -38,5 +39,3 @@ Table for DevOps Solsution conponents
 | S.No |  C1 DevOps Solsution conponents   | C2 DevOps Solsution conponents   |c3 DevOps Solsution conponents |
 |-------- |:-----------------|:--------------:|------------------:|
 | 1 | R1        | R2   | R3 |
-
-
