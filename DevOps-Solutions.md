@@ -23,7 +23,7 @@ Welcome to the KpiTech Infra Solution Wiki! This space serves as the central hub
 Table for DevOps Solsution conponents
 
 | S.No |  C1    | C2    |c3  |
-|-------- |-----------------|--------------|------------------|
+|:-------- |:-----------------:|--------------:|------------------:|
 | 1 | R1        | R2   | R3 |
 
 
