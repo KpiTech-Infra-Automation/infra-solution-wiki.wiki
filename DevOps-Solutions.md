@@ -3,8 +3,10 @@
 # 📝Table of Content
 
 - [Intoduction](#Intoduction)
-  - [subtask](#subtask)
-  - [Installation](#Installation)
+  - [Objectives](#Objectives)
+  - [Architecture Overview ](#Architecture Overview )
+  - [DevOps Solution Design](#DevOps Solution Design )
+  - [Installation Steps](#Installation Steps)
 
 ---
 
