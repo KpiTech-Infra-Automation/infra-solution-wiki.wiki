@@ -5,8 +5,8 @@
 - [Intoduction](#Intoduction)
   - [Objectives](#Objectives)
   - [Architecture Overview ](#ArchitectureOverview)
-  - [DevOps Solution Design](#DevOps Solution Design )
-  - [Installation Steps](#Installation Steps)
+  - [DevOps Solution Design](#DevOpsSolutionDesign )
+  - [Installation Steps](#InstallationSteps)
 
 ---
 
