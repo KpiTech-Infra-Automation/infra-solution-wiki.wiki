@@ -14,7 +14,7 @@ Welcome to the KpiTech Infra Solution Wiki! This space serves as the central hub
 
 
 
-### 📘 Overview 
+### 📘 Architecture Overview 
 
 This document outlines the key components, architecture, tools, and best practices for designing a robust DevOps solution.
 
