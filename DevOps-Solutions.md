@@ -10,7 +10,7 @@
 
 ---
 
-## 📘**Introduction**
+## 📘Introduction
 
 Welcome to the KpiTech Infra Solution Wiki! This space serves as the central hub for all documentation related to the project.
 
@@ -31,10 +31,10 @@ DevOps Solution Design is the blueprint for implementing DevOps practices across
 [GitHub](https://github.com)![Alt text](https://github.com/KpiTech-Infra-Automation/Infra-automation-public/blob/main/DevOps-design.JPG)
 
 
-### Installation Steps
+### Setup Installation Guide
 
 
-Table for DevOps Solsution conponents
+DevOps Solution Component
 
 | S.No |  C1 DevOps Solsution conponents   | C2 DevOps Solsution conponents   |c3 DevOps Solsution conponents |
 |-------- |:-----------------|:--------------:|------------------:|
