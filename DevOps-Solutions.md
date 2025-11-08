@@ -30,13 +30,13 @@ The core strategic goal for this initiative is to establish a fully version-cont
 
 ### Key Strategic Goals:
 
-Full GitOps Compliance: Ensure 100% of infrastructure state is defined as code, with all changes initiated exclusively via approved GitHub Pull Requests (PRs).
+- Full GitOps Compliance: Ensure 100% of infrastructure state is defined as code, with all changes initiated exclusively via approved GitHub Pull Requests (PRs).
 
-Minimize Configuration Drift: Reduce unplanned configuration drift by eliminating manual cloud console changes and increasing the consistency of environment spin-up and tear-down.
+- Minimize Configuration Drift: Reduce unplanned configuration drift by eliminating manual cloud console changes and increasing the consistency of environment spin-up and tear-down.
 
-Enhance Security and Compliance: Integrate static analysis (Policy as Code) into GitHub Actions to validate IaC against policies before deployment, ensuring a complete audit trail for every change.
+- Enhance Security and Compliance: Integrate static analysis (Policy as Code) into GitHub Actions to validate IaC against policies before deployment, ensuring a complete audit trail for every change.
 
-Accelerate Delivery: Decrease the average time required to provision new, standardized environments from days to minutes, accelerating the overall delivery cycle.
+- Accelerate Delivery: Decrease the average time required to provision new, standardized environments from days to minutes, accelerating the overall delivery cycle.
 
 ---
 
