@@ -28,7 +28,7 @@ This document outlines the key components, architecture, tools, and best practic
 
 DevOps Solution Design is the blueprint for implementing DevOps practices across software development and IT operations
 
-[GitHub](https://github.com)![Alt text](https://github.com/KpiTech-Infra-Automation/Infra-automation-public/blob/main/DevOps-design.JPG)
+[DevOps Solution Design](https://github.com)![Alt text](https://github.com/KpiTech-Infra-Automation/Infra-automation-public/blob/main/DevOps-design.JPG)
 
 
 ### 🛠️ Setup Installation Guide
