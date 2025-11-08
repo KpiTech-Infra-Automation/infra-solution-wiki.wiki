@@ -58,12 +58,9 @@ The DevOps Solution Design acts as the blueprint for implementing standardized D
 
 This guide provides step-by-step instructions for setting up the necessary dependencies, authenticating with the cloud environment, and deploying the core automation components.
 
----
 
 ### DevOps Solution Components
 
 | S.No |  Cloud/Provider (C1)   | Automation Tool (C2)   |Managed Resource (C3) |
 |-------- |:-----------------|:--------------:|------------------:|
 | 1 | R1        | R2   | R3 |
-
----
